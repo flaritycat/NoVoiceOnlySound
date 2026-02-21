@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / data
+data/
+recordings/
+*.wav
+*.flac
+*.mp3
+
+# Mobile
+*.apk
+*.aab
+*.ipa
+build/
+dist/
